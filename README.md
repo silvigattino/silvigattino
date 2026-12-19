@@ -27,5 +27,3 @@ I like taking models beyond the notebook: from data and modeling to production, 
 **Software:** C# · .NET · ASP.NET · Web API · REST · Entity Framework
 **Data:** SQL Server · T-SQL · SSIS · SSRS · MySQL · Docker · Git
 
-## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
